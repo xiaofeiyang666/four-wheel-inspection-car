@@ -1,0 +1,19 @@
+# Keil and ARM build output
+MDK-ARM/Wheel_Mobile/
+steering_board/scp/
+*.o
+*.obj
+*.crf
+*.d
+*.axf
+*.hex
+*.lst
+*.map
+*.dep
+*.lnp
+*.uvguix.*
+*.uvoptx
+*.bak
+*.build_log.htm
+DebugConfig/
+.vscode/
